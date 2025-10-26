@@ -1,0 +1,16 @@
+# env/cache/IDE
+.venv/
+f1_cache/
+__pycache__/
+*.pyc
+.idea/
+
+# artefacte/model
+*.pkl
+*.log
+
+# fișiere generate în runtime
+live_*.csv
+predictions_*.csv
+train_curatat.csv
+train_curatat.cvs
