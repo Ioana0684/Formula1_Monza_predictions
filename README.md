@@ -15,3 +15,6 @@ Componente:
  4. API Live FastF1 → colectare de date în timp real (rezultate, timpi, strategie, meteo)
 
  5. LLM (Flan-T5-small) → explicații pentru predicții și Q&A despre circuite
+
+ 6. ### Vizualizare – Probabilitate Top10 (Monza 2025)
+![Probabilitate Top10 – Monza 2025](images monza top10.png) 
